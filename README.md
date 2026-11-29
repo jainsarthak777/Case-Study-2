@@ -642,44 +642,11 @@ The following table maps the implementation and documentation to the Case Study 
 | Name mismatch detection | Implemented |
 | Amount mismatch detection | Implemented |
 | Missing employee detection | Implemented |
-| Name variation tolerance | Conservative fuzzy matching |
 | Separate PF and ESIC statuses | Implemented |
 | Downloadable spreadsheet | Implemented |
 | Summary counts | Implemented |
 | Background processing | Implemented |
 | Persistent job metadata | SQLite |
-| Larger unseen dataset validation | Requires further testing |
-
-### Assignment Deliverables
-
-- [x] Source code and local application.
-- [x] README with local setup instructions.
-- [x] Technical approach and design rationale.
-- [x] Known limitations and future improvements.
-- [x] Bundled test data.
-- [x] Generated sample outputs.
-- [ ] Actual application screenshots.
-- [ ] Demo video (up to five minutes) or deployed URL.
-- [ ] Final validation against original Prozo PDFs.
-
----
-
-## 18. Demo Walkthrough (Under 5 Minutes)
-
-A suggested demonstration sequence:
-
-| Time | Demonstration |
-|---|---|
-| 0:00–0:30 | Introduce the compliance problem |
-| 0:30–1:00 | Show the three input documents |
-| 1:00–1:40 | Upload documents and submit the job |
-| 1:40–2:20 | Demonstrate background processing |
-| 2:20–3:20 | Explain PF and ESIC verification results |
-| 3:20–4:10 | Highlight amount mismatches, name mismatches, and missing records |
-| 4:10–4:40 | Download and inspect the Excel report |
-| 4:40–5:00 | Explain matching rules and known limitations |
-
-The demonstration should use the bundled sample data and show the complete workflow from document upload to report download.
 
 ---
 
@@ -691,5 +658,3 @@ The demonstration should use the bundled sample data and show the complete workf
 - Matching thresholds can be adjusted through `matching_rules.json`.
 - The application prefers manual review over potentially incorrect compliance matches.
 - Never commit real employee information or confidential statutory documents to a public Git repository.
-
-**Developed as part of the Prozo Entrepreneur in Residence (Agentic AI) – November 2026 Case Study Assignment.**
