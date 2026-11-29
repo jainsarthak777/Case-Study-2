@@ -8,6 +8,15 @@ An automated document reconciliation system that verifies employee-level PF and 
 
 ---
 
+## Live deployment
+
+The application is available here:
+
+**[Open the live Case Study 2 application](https://case-study-2-blond.vercel.app/)**
+
+
+---
+
 ## 1. Project Overview
 
 Vendor agencies deploy contract employees across fulfilment centres and submit monthly wagesheets along with statutory PF and ESIC Electronic Challan cum Return (ECR) documents.
