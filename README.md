@@ -469,29 +469,27 @@ The following screenshots will demonstrate the actual application workflow.
 
 ### Application Home Page
 
-![Application Home Page](docs/screenshots/home.png)
+<img width="1917" height="755" alt="image" src="https://github.com/user-attachments/assets/063c5886-f136-4a0e-a0ef-30d4e4bf506b" />
 
 ### Document Upload
 
-![Document Upload](docs/screenshots/upload.png)
+<img width="1916" height="626" alt="image" src="https://github.com/user-attachments/assets/c2cb4392-eb00-452d-ad44-e2c742cc83ec" />
 
 ### Background Processing
 
-![Processing Progress](docs/screenshots/progress.png)
+<img width="1883" height="720" alt="image" src="https://github.com/user-attachments/assets/62ca3d9a-a5d6-425d-878c-e9063e032cff" />
 
 ### Employee Verification Results
 
-![Verification Results](docs/screenshots/results.png)
+<img width="1900" height="952" alt="image" src="https://github.com/user-attachments/assets/7713fa35-386c-4137-bc9f-f50387daef3c" />
 
 ### Summary Dashboard
 
-![Summary Dashboard](docs/screenshots/summary.png)
+<img width="1887" height="577" alt="image" src="https://github.com/user-attachments/assets/80962ac4-22fc-4ca8-9879-9e5cb2e3d8f9" />
 
 ### Downloadable Excel Report
 
-![Excel Report](docs/screenshots/report.png)
-
-*Replace these placeholders with actual screenshots before publishing the repository.*
+<img width="1436" height="655" alt="image" src="https://github.com/user-attachments/assets/af1ca49f-adb9-4fb1-a8a0-8c252bad04b8" />
 
 ---
 
@@ -532,8 +530,6 @@ case-2/
     ├── jobs.sqlite
     └── [generated job files]
 ```
-
-Runtime files, virtual environments, Python caches, and temporary files are excluded from Git.
 
 ---
 
